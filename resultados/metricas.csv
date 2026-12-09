@@ -1,0 +1,7 @@
+datos,detector,conjunto,precision,recall,f1,accuracy,tp,fp,fn,tn
+comentarios.csv,1 lista de palabras (linea base),validacion,0.913,1.0,0.9545,0.9231,21,2,0,3
+comentarios.csv,1 lista de palabras (linea base),prueba,0.9565,1.0,0.9778,0.963,22,1,0,4
+comentarios.csv,2 lista + limpieza del texto,validacion,0.913,1.0,0.9545,0.9231,21,2,0,3
+comentarios.csv,2 lista + limpieza del texto,prueba,0.9565,1.0,0.9778,0.963,22,1,0,4
+comentarios.csv,3 clasificador (regresion logistica),validacion,0.8696,0.9524,0.9091,0.8462,20,3,1,2
+comentarios.csv,3 clasificador (regresion logistica),prueba,0.88,1.0,0.9362,0.8889,22,3,0,2
